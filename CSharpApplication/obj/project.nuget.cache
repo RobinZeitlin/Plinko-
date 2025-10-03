@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LBnZvp0a5WU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\robin\\Desktop\\CSharpApplication\\CSharpApplication\\CSharpApplication.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\robin\\.nuget\\packages\\ppy.sdl2-cs\\1.0.82\\ppy.sdl2-cs.1.0.82.nupkg.sha512"
+  ],
+  "logs": []
+}
